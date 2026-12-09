@@ -1,0 +1,16 @@
+# Footage and renders never go in git
+footage/
+renders/
+out/
+*.mp4
+*.mov
+*.mkv
+*.insv
+*.360
+*.lrv
+*.wav
+*.mp3
+node_modules/
+__pycache__/
+.DS_Store
+.env
