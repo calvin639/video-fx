@@ -1,0 +1,14 @@
+#!/bin/zsh
+# usage: scripts/vendor-update <git-url> [ref]
+# Clones upstream into a temp dir and prints its HEAD and file list so you can
+# diff against vendor/<name>/ by hand. It never changes vendor/ itself.
+set -e
+url="$1"; ref="${2:-HEAD}"
+[ -n "$url" ] || { echo "usage: $0 <git-url> [ref]"; exit 2; }
+tmp="$(mktemp -d)"
+git clone --quiet "$url" "$tmp/up"
+git -C "$tmp/up" checkout --quiet "$ref"
+echo "Upstream SHA: $(git -C "$tmp/up" rev-parse HEAD)"
+echo "Cloned to: $tmp/up"
+echo "Diff with: diff -ru vendor/<name> $tmp/up -x .git"
+echo "After reading the diff, copy the files in yourself and update vendor/UPSTREAM.md."
