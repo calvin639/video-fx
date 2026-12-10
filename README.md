@@ -11,6 +11,7 @@ tools such as `map-ride`.
 
 | Skill | What it does |
 |---|---|
+| `bobble-head` | Frozen, enlarged bobble heads on tapering necks over a clip for a second, real heads painted out |
 | `map-ride` | A cartoon sprite rides a real route on a drawn OpenStreetMap, trail filling in; optional GPX and footage inset |
 | `remotion` | Animated overlays (titles, counters, lower thirds) rendered as transparent video |
 | `capcut` | Build editable CapCut desktop drafts from the command line with `capcut-cli` |
