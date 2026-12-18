@@ -1,0 +1,62 @@
+{
+  "segments": [
+    {
+      "fx": "MissionCard",
+      "props": {
+        "src": "footage/ride.mp4",
+        "mission": "Get Koka & Noodle to the beach"
+      }
+    },
+    {
+      "fx": "InnerVoice",
+      "props": {
+        "src": "footage/wagon.mp4",
+        "head": {
+          "x": 0.64,
+          "y": 0.35
+        },
+        "thought": "are we there yet?",
+        "tag": "Noodle's inner voice"
+      }
+    },
+    {
+      "fx": "TripleZoom",
+      "props": {
+        "src": "footage/dig.mp4",
+        "focus": {
+          "x": 0.52,
+          "y": 0.78
+        },
+        "caption": "DIG DIG DIG!",
+        "sub": "Koka found the beach",
+        "captionY": 0.2
+      }
+    },
+    {
+      "fx": "FreezeSweat",
+      "props": {
+        "src": "footage/hole.mp4",
+        "focus": {
+          "x": 0.5,
+          "y": 0.23
+        },
+        "caption": "...who's filling\nthat in?"
+      }
+    },
+    {
+      "fx": "VerdictStamp",
+      "props": {
+        "src": "footage/judges.mp4",
+        "word": "GOOD DOGS",
+        "mood": "good",
+        "tag": "Beach day",
+        "tagSub": "★★★★★",
+        "footer": "mission complete!"
+      }
+    }
+  ],
+  "music": {
+    "src": "audio/music.wav",
+    "volume": 0.3
+  }
+}
